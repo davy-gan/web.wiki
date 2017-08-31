@@ -1,36 +1,37 @@
-// 将设置放入此文件中以覆盖默认设置
 {
-    "workbench.iconTheme": "vscode-icons",
-    "workbench.colorTheme": "One Dark Pro",
-    "editor.fontSize": 14,
-    "editor.lineHeight": 24,
-    "beautify.language": {
-        "js": {
-            "type": ["javascript", "json"],
-            "filename": [".jshintrc", ".jsbeautifyrc"]
-            // "ext": ["js", "json"]
-            // ^^ to set extensions to be beautified using the javascript beautifier
-        },
-        "css": ["css", "scss"],
-        "html": ["htm", "html", "twig"]
-        // ^^ providing just an array sets the VS Code file type
+  "emmet.syntaxProfiles": {
+    "vue-html": "html",
+    "vue": "html"
+  },
+  "beautify.language": {
+    "js": {
+      "type": ["json"],
+      "filename": [".jshintrc", ".jsbeautify"]
     },
-    "terminal.integrated.fontSize": 14,
-    "terminal.integrated.lineHeight": 1.4,
-    "vetur.format.html.wrap_attributes": "force",
-    "emmet.syntaxProfiles": {
-        "vue-html": "html",
-        "vue": "html"
-    },
-    "workbench.statusBar.visible": true,
-    "workbench.activityBar.visible": true,
-    "html.format.wrapAttributes": "force",
-    "html.format.contentUnformatted": null,
-    "typescript.format.insertSpaceAfterCommaDelimiter": false,
-    "javascript.format.insertSpaceAfterCommaDelimiter": false,
-    "editor.tabSize": 2,
-    "files.trimTrailingWhitespace": true,
-    "window.zoomLevel": 0
+    "css": ["css", "scss"],
+    "html": ["htm", "html", "twig"]
+  },
+  "javascript.validate.enable": false,
+  "stylelint.enable": true,
+  "css.validate": false,
+  "editor.fontSize": 14,
+  "editor.lineHeight": 28,
+  "terminal.integrated.fontSize": 14,
+  "terminal.integrated.lineHeight": 1.4,
+  "git.confirmSync": false,
+  "workbench.statusBar.visible": true,
+  "workbench.activityBar.visible": true,
+  "workbench.colorTheme": "One Dark Pro",
+  "extensions.autoUpdate": false,
+  "window.zoomLevel": 0,
+  "git.enableSmartCommit": true,
+  "prettier.eslintIntegration": true,
+  "workbench.colorCustomizations": {},
+  "workbench.iconTheme": "vscode-icons",
+  "editor.wordWrap": "on",
+  "vetur.format.scriptInitialIndent": true,
+  "vetur.format.styleInitialIndent": true,
+  "vetur.format.css.newline_between_rules": false
 }
 
 //.jsbeautifyrc 文件
