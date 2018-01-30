@@ -3,20 +3,23 @@
     "vue-html": "html",
     "vue": "html"
   },
+  "files.associations": {
+    "*.ejs": "html",
+    "*.twig": "html"
+  },
   "beautify.language": {
     "js": {
       "type": ["json"],
       "filename": [".jshintrc", ".jsbeautify"]
     },
     "css": ["css", "scss"],
-    "html": ["htm", "html", "twig"]
+    "html": ["htm", "html", "twig", "ejs"]
   },
   "javascript.validate.enable": false,
-  "stylelint.enable": true,
   "css.validate": false,
   "editor.fontSize": 14,
   "editor.lineHeight": 28,
-  "terminal.integrated.fontSize": 14,
+  "terminal.integrated.fontSize": 15,
   "terminal.integrated.lineHeight": 1.4,
   "git.confirmSync": false,
   "workbench.statusBar.visible": true,
@@ -26,17 +29,55 @@
   "window.zoomLevel": 0,
   "git.enableSmartCommit": true,
   "prettier.eslintIntegration": true,
-  "workbench.colorCustomizations": {},
   "workbench.iconTheme": "vscode-icons",
   "editor.wordWrap": "on",
-  "vetur.format.scriptInitialIndent": true,
-  "vetur.format.styleInitialIndent": true,
-  "vetur.format.css.newline_between_rules": false
-}
-
-//.jsbeautifyrc 文件
-{
-    "brace_style": "collapse,preserve-inline",
-    "indent_size": "2",
-    "indent_char": " "
+  "prettier.singleQuote": true,
+  "html.format.wrapAttributes": "force-expand-multiline",
+  "vetur.format.defaultFormatter.html": "none",
+  // "vetur.format.defaultFormatterOptions": {
+  //   "js-beautify-html": {
+  //     "wrap_attributes": "force-expand-multiline"
+  //   }
+  // },
+  "terminal.integrated.shell.linux": "/bin/bash",
+  "terminal.integrated.shell.osx": "/bin/bash",
+  "terminal.integrated.fontFamily": "Monaco",
+  "emmet.includeLanguages": {
+    "javascript": "javascriptreact"
+  },
+  "sublimeTextKeymap.promptV3Features": true,
+  "editor.multiCursorModifier": "ctrlCmd",
+  "editor.snippetSuggestions": "top",
+  "vsicons.dontShowNewVersionMessage": true,
+  "editor.fontFamily": "Ayuthaya, Menlo, Monaco, 'Courier New', monospace",
+  "typescript.validate.enable": false,
+  "eslint.autoFixOnSave": true,
+  "eslint.validate": [
+    "javascript",
+    "javascriptreact",
+    "html",
+    {
+      "language": "vue",
+      "autoFix": true
+    }
+  ],
+  // "files.exclude": {
+  //   "**/.git": true,
+  //   "**/.svn": true,
+  //   "**/.hg": true,
+  //   "**/CVS": true,
+  //   "**/.DS_Store": true,
+  //   "**/tmp": true,
+  //   "**/node_modules": true,
+  //   "**/bower_components": true,
+  //   "**/dist": true
+  // }
+  // "files.watcherExclude": {
+  //   "**/.git/objects/**": true,
+  //   "**/.git/subtree-cache/**": true,
+  //   "**/node_modules/**": true,
+  //   "**/tmp/**": true,
+  //   "**/bower_components/**": true,
+  //   "**/dist/**": true
+  // }
 }
