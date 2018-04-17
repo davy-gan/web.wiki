@@ -1,4 +1,4 @@
-
+```javascript
 window.addEventListener("resize", function () {
   if (document.activeElement.tagName == "INPUT" || document.activeElement.tagName == "TEXTAREA") {
     window.setTimeout(function () { 
@@ -6,3 +6,4 @@ window.addEventListener("resize", function () {
     },0);
   }
 })
+```
