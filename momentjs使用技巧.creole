@@ -1,4 +1,7 @@
-# 计算两个日期时间差 const time = moment.duration(moment('20180702') - moment(20180623)).asDays();
+# 计算两个日期时间差 
+```javascript
+const time = moment.duration(moment('20180702') - moment(20180623)).asDays();
+```
 # [使用moment.js加减日期时间 ](https://majing.io/posts/10000006081171)
 ```javascript
 增加日期时间
