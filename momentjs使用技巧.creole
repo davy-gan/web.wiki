@@ -48,5 +48,10 @@ moment().subtract(Duration);
 moment().subtract(Object);
 
 3.时间前后判断
-[[http://momentjs.cn/docs/#/query/is-before/|时间前后判断]]
+http://momentjs.cn/docs/#/query/is-before/
+moment().isBefore(Moment|String|Number|Date|Array);
+moment().isBefore(Moment|String|Number|Date|Array, String);
+moment().isAfter(Moment|String|Number|Date|Array);
+moment().isAfter(Moment|String|Number|Date|Array, String);
+moment('2010-10-20').isBefore('2010-10-21'); // true
 ```
