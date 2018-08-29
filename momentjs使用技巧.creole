@@ -46,4 +46,7 @@ moment("2018-01-28").add(1, 'months');
 moment().subtract(Number, String);
 moment().subtract(Duration);
 moment().subtract(Object);
+
+3.时间前后判断
+[[http://momentjs.cn/docs/#/query/is-before/|时间前后判断]]
 ```
