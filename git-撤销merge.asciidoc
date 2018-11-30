@@ -1,0 +1,5 @@
+git log  查看后退对应版本
+
+git reset --hard 【版本号】
+
+如果需要远程推送的话 git push --force
