@@ -1,0 +1,17 @@
+1. lodash 对数组，对象，字符串等数据类型的常用操作
+https://www.lodashjs.com/docs/4.17.5.html
+
+2. moment 一个强大的用于进行日期格式化与转换的工具库
+http://momentjs.cn/
+
+3.react-document-title 动态设置react单页应用title
+https://www.npmjs.com/package/react-document-title
+
+4.js-cookie Js-cookie是一个轻量级的操作浏览器cookie的前端库
+https://www.npmjs.com/package/js-cookie
+
+5.classnames 用于快速组合CSS类，通常配合React使用
+https://www.npmjs.com/package/classnames
+
+6.query-string 解析和操作url query字段的方法，方便我们操作url
+https://www.npmjs.com/package/query-string
