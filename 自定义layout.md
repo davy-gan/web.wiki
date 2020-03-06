@@ -3,6 +3,8 @@
 import React from 'react';
 import Link from 'link';
 import { Menu, Avatar, Breadcrumb } from 'antd';
+import Backend from 'react-dnd-html5-backend';
+import { DndProvider } from 'react-dnd';
 
 import routes from '../../config/routes';
 
@@ -59,7 +61,14 @@ const styles = {
   },
   content: {
     display: 'flex',
-    minHeight: `calc(100vh - 32px - ${setting.headerHeight}px`,
+    minHeight: `calc(100vh - ${setting.headerHeight}px - 50px - 40px`,
+  },
+  footer: {
+    height: 40,
+    lineHeight: '40px',
+    textAlign: 'center',
+    color: '#9B9B9B',
+    background: '#F0F2F5',
   },
 
   menuItem: {
@@ -85,15 +94,20 @@ function generateMenu(menuRoutes, parentPath = '', parents = []) {
     );
     if (route.routes && route.routes.length) {
       // 有子元素
+      const result = generateMenu(route.routes, path, [
+        ...parents,
+        {
+          ...route,
+          path,
+        },
+      ]);
+      if (result.matchRoute.key) {
+        matchRoute.key = result.matchRoute.key;
+        matchRoute.routes = result.matchRoute.routes;
+      }
       menu.push(
         <Menu.SubMenu title={title} key={path}>
-          {generateMenu(route.routes, path, [
-            ...parents,
-            {
-              ...route,
-              path,
-            },
-          ])}
+          {result.menu}
         </Menu.SubMenu>,
       );
     } else if (route.path && route.component) {
@@ -115,7 +129,7 @@ const Right = () => (
       src={``}
       alt="avatar"
     />
-    <span>小明</span>
+    <span>xxxx</span>
   </div>
 );
 
@@ -155,18 +169,25 @@ const BasicLayout = props => {
           <Breadcrumb>
             {matchRoute.routes.map(t => (
               <Breadcrumb.Item key={t.path}>
-                <Link to={t.path}>{t.name}</Link>
+                <Link to={t.path} style={{ fontSize: 12 }}>
+                  {t.name}
+                </Link>
               </Breadcrumb.Item>
             ))}
           </Breadcrumb>
         </div>
-        <div style={styles.content}>{children}</div>
+        <div style={styles.content}>
+          <DndProvider backend={Backend}>{children}</DndProvider>
+        </div>
       </div>
+      <div style={styles.footer}>
+       sssssss
     </div>
   );
 };
 
 export default BasicLayout;
+
 
 
 ````
