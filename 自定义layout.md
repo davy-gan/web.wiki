@@ -1,5 +1,4 @@
 ````javascript
-
 import React from 'react';
 import Link from 'link';
 import { Menu, Avatar, Breadcrumb } from 'antd';
@@ -10,7 +9,7 @@ import routes from '../../config/routes';
 
 const setting = {
   logo: '',
-  title: '平台',
+  title: '数据平台',
   headerHeight: 48,
 };
 
@@ -92,7 +91,7 @@ function generateMenu(menuRoutes, parentPath = '', parents = []) {
         {name}
       </Link>
     );
-    if (route.routes && route.routes.length) {
+    if (route.routes && route.routes.length && !route.hideInMenu) {
       // 有子元素
       const result = generateMenu(route.routes, path, [
         ...parents,
@@ -110,7 +109,7 @@ function generateMenu(menuRoutes, parentPath = '', parents = []) {
           {result.menu}
         </Menu.SubMenu>,
       );
-    } else if (route.path && route.component) {
+    } else if (route.path && route.component && !route.hideInMenu) {
       menu.push(<Menu.Item key={path}>{title}</Menu.Item>);
     }
     if (window.location.pathname === path) {
@@ -181,13 +180,12 @@ const BasicLayout = props => {
         </div>
       </div>
       <div style={styles.footer}>
-       sssssss
+        xxxxxx
+      </div>
     </div>
   );
 };
 
 export default BasicLayout;
-
-
 
 ````
