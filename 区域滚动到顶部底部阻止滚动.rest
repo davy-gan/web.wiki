@@ -24,3 +24,22 @@ $.fn.scrollUnique = function () {
 };
 
 $('.chat-content').scrollUnique();
+
+watch: {
+   	 FormVisible() {
+      let mo = function(e) {
+        e.preventDefault()
+      }
+      if (!this.FormVisible) {
+        document.body.style.overflow = '' 
+        document.removeEventListener('touchmove', mo, false)
+      }
+      if (this.FormVisible) {
+        document.body.style.overflow = 'hidden'
+        document.addEventListener('touchmove', mo, false)
+      }
+     }
+    }
+————————————————
+版权声明：本文为CSDN博主「star星辉」的原创文章，遵循CC 4.0 BY-SA版权协议，转载请附上原文出处链接及本声明。
+原文链接：https://blog.csdn.net/qq_43227958/java/article/details/90484887
