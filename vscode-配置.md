@@ -4,34 +4,59 @@
     "vue-html": "html",
     "vue": "html"
   },
+  "emmet.includeLanguages": {
+    "javascript": "javascriptreact",
+    // "javascript": "html",
+    "wxml": "html",
+    "vue-html": "html",
+    "vue": "html"
+  },
+  "emmet.triggerExpansionOnTab": true,
+  "emmet.showAbbreviationSuggestions": true,
+  "emmet.showExpandedAbbreviation": "always",
   "files.associations": {
     "*.ejs": "html",
     "*.twig": "html",
     "*.cjson": "jsonc",
     "*.wxss": "css",
     "*.wxs": "javascript",
-    "*.json": "javascript"
+    "*.json": "jsonc",
+    "*.vue": "vue",
+    "*.scss": "scss",
+    "*.db": "sql"
   },
   "beautify.language": {
     "js": {
-      "type": ["json"],
-      "filename": [".jshintrc", ".jsbeautify"]
+      "type": [
+        "json"
+      ],
+      "filename": [
+        ".jshintrc",
+        ".jsbeautify"
+      ]
     },
-    "css": ["css", "scss"],
-    "html": ["htm", "html", "twig", "ejs"]
+    "css": [
+      "css",
+      "scss"
+    ],
+    "html": [
+      "htm",
+      "html",
+      "twig",
+      "ejs"
+    ],
   },
   "javascript.validate.enable": false,
   "css.validate": false,
-  "editor.fontSize": 14,
-  "editor.lineHeight": 25,
-  // "editor.formatOnSave": true,
+  "editor.fontSize": 15,
+  "editor.lineHeight": 22,
   "editor.tabSize": 2,
   "editor.quickSuggestions": {
     "other": true,
     "comments": true,
     "strings": true
   },
-  "editor.fontFamily": "Ayuthaya, Menlo, Monaco, 'Courier New', monospace",
+  // "editor.fontFamily": "Ayuthaya, Menlo, Monaco, 'Courier New', monospace",
   "editor.wordWrap": "on",
   // By default, common template. Do not modify it!!!!!
   "editor.detectIndentation": false,
@@ -39,17 +64,14 @@
   "editor.formatOnSave": true,
   // Enable per-language
   //配置 ESLint 检查的文件类型
-  "editor.quickSuggestions": {
-    "strings": true
-  },
   // 开启eslint自动修复js/ts功能
   "editor.codeActionsOnSave": {
+    "source.fixAll": true,
     "source.fixAll.eslint": true
   },
+  "editor.largeFileOptimizations": false,
   // 控制选取范围是否有圆角
   "typescript.validate.enable": true,
-  "terminal.integrated.fontSize": 15,
-  "terminal.integrated.lineHeight": 2.4,
   "git.confirmSync": false,
   "workbench.statusBar.visible": true,
   "workbench.activityBar.visible": true,
@@ -58,12 +80,12 @@
   "git.enableSmartCommit": true,
   "html.format.wrapAttributes": "force-expand-multiline",
   "vetur.format.defaultFormatter.html": "js-beautify-html",
-  "vetur.format.defaultFormatter.js": "vscode-typescript",
+  "vetur.format.defaultFormatter.js": "prettier",
   "javascript.format.insertSpaceBeforeFunctionParenthesis": true,
   "javascript.format.insertSpaceAfterFunctionKeywordForAnonymousFunctions": false,
   "vetur.format.defaultFormatterOptions": {
     "js-beautify-html": {
-      "wrap_attributes": "aligned-multiple",
+      "wrap_attributes": "force",
       "singleQuote": false
     },
     "prettyhtml": {
@@ -74,26 +96,35 @@
     },
     "prettier": {
       "semi": false,
-      "singleQuote": true
+      "singleQuote": true,
+      "trailingComma": "none"
     }
   },
-  "terminal.integrated.shell.linux": "/bin/bash",
-  "terminal.integrated.shell.osx": "/bin/zsh",
-  "terminal.integrated.fontFamily": "Hack Nerd Font",
-  "emmet.includeLanguages": {
-    "javascript": "javascriptreact",
-    "wxml": "html"
+  "terminal.integrated.fontSize": 15,
+  // "terminal.integrated.lineHeight": 1,
+  // "terminal.integrated.shell.linux": "/bin/bash",
+  // "terminal.integrated.shell.osx": "/bin/zsh",
+  // "terminal.integrated.shell.windows": "D:\\Program Files\\Git\\bin\\bash.exe",
+  "terminal.integrated.profiles.windows": { // Add a PowerShell profile that doesn't run the profile
+    "Git Bash": {
+      "path": "D:\\Program Files\\Git\\bin\\bash.exe",
+      "args": [
+        "--login"
+      ],
+    }
   },
-  "eslint.validate": [
-    "javascript",
-    "javascriptreact",
-    "html"
-    // "vue"
-    // {
-    // "language": "vue"
-    // "autoFix": true
-    // }
-  ],
+  "terminal.integrated.defaultProfile.windows": "Git Bash",
+  // "terminal.integrated.fontFamily": "Hack Nerd Font",
+  // "eslint.validate": [
+  //   "javascript",
+  //   "javascriptreact",
+  //   "html"
+  //   "vue"
+  //   {
+  //   "language": "vue"
+  //   "autoFix": true
+  //   }
+  // ],
   "workbench.iconTheme": "vscode-icons",
   "vsicons.dontShowNewVersionMessage": true,
   "search.exclude": {
@@ -127,9 +158,9 @@
     "@": "${workspaceRoot}/src"
   },
   "gitlens.advanced.messages": {
-    "suppressCommitHasNoPreviousCommitWarning": true
+    "suppressCommitHasNoPreviousCommitWarning": true,
+    "suppressGitMissingWarning": true
   },
-  "http.proxyAuthorization": "false",
   // 是否已启用自动刷新
   "git.autorefresh": true,
   // 控制终端游标是否闪烁。
@@ -139,27 +170,40 @@
     "editor.defaultFormatter": "octref.vetur"
   },
   "[html]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode"
+    "editor.defaultFormatter": "octref.vetur"
   },
   "[javascript]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode"
+    "editor.defaultFormatter": "octref.vetur"
   },
-  "[jsonc]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  "[typescriptreact]": {
+    "editor.defaultFormatter": "octref.vetur"
   },
-  "[json]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode"
-  },
-  "[less]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode"
-  },
+  // "[json]": {
+  //   "editor.defaultFormatter": "octref.vetur"
+  // },
+  // "[less]": {
+  //   "editor.defaultFormatter": "octref.vetur"
+  // },
+  // "[scss]": {
+  //   "editor.defaultFormatter": "octref.vetur"
+  // },
   "[scss]": {
     "editor.defaultFormatter": "michelemelluso.code-beautifier"
   },
-  "[typescriptreact]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  "[sass]": {
+    "editor.defaultFormatter": "michelemelluso.code-beautifier"
   },
-  "prettier.printWidth": 300, // 每行最大宽度
+  "[jsonc]": {
+    "editor.quickSuggestions": {
+      "strings": true
+    },
+    "editor.suggest.insertMode": "replace",
+    "gitlens.codeLens.scopes": [
+      "document"
+    ],
+    "editor.defaultFormatter": "octref.vetur"
+  },
+  "prettier.printWidth": 100, // 每行最大宽度
   "prettier.tabWidth": 2, // 制表符宽度
   "prettier.useTabs": false, // 是否使用 tab 代替 space(空格)
   "prettier.semi": false, // 句尾是否自动补全“分号”
@@ -173,7 +217,12 @@
   "prettier.htmlWhitespaceSensitivity": "css", // 空格敏感度 css|strict|ignore
   "prettier.vueIndentScriptAndStyle": false,
   "prettier.endOfLine": "lf", // 收尾 auto|lf|crlf|cr
-  "prettier.proseWrap": "never",// MakeDown超长折行 always|never|preserve 总是|从不|遵循原格式
+  "prettier.proseWrap": "never",
+  "git.ignoreWindowsGit27Warning": true,
+  "i18n-ally.displayLanguage": "zh",
+  "i18n-ally.annotationInPlace": false,
+  "i18n-ally.annotationDelimiter": "→",
+  "i18n-ally.editor.preferEditor": true,
 }
 
 ```
